@@ -358,7 +358,6 @@ h1, h2, h3, h4 {
     <button type="button" onclick="goFeature('quizZone')">Quiz kiến thức</button>
     <button type="button" onclick="goFeature('galleryZone')">Góc ảnh</button>
     <button type="button" onclick="goFeature('festivalZone')">Lễ hội</button>
-  <button type="button" onclick="goFeature('contactTeam')">Liên hệ &amp; Đội ngũ</button>
   <button id="adminOpenBtn" type="button" onclick="openAdmin()">Đăng nhập thành viên</button></nav>
 </div></header>
 <main id="homeView">
@@ -433,55 +432,20 @@ h1, h2, h3, h4 {
   <h2 id="dishTitle">Tên món ăn</h2><p>Nội dung đang được cập nhật.</p>
   <button type="button" class="back-btn" onclick="goMenu()">← Quay lại danh sách món ăn</button>
 </div></section>
-
-<style>
-.info-section{max-width:1160px;margin:0 auto;padding:58px 24px}
-.info-section .section-heading{text-align:center;margin-bottom:26px}
-.info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.info-card{background:var(--paper);border:1px solid #eadcc8;border-radius:18px;padding:24px;box-shadow:0 6px 18px #57351a0b}
-.info-card h3{color:var(--wine);font-family:Georgia,serif;font-size:1.35rem;margin:0 0 12px}
-.info-card p{color:var(--muted);line-height:1.75;margin:8px 0}
-.team-list{list-style:none;counter-reset:team;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.team-list li{counter-increment:team;background:#fff8ec;border:1px solid #eadcc8;border-radius:12px;padding:12px 14px;color:var(--ink);font-weight:650}
-.team-list li:before{content:counter(team,decimal-leading-zero);display:inline-grid;place-items:center;width:30px;height:30px;margin-right:10px;border-radius:50%;background:#f2e2c8;color:var(--wine);font-size:.82rem}
-.contact-steps{padding-left:20px;color:var(--muted);line-height:1.8}
-.contact-note{margin-top:14px;padding:13px 15px;border-left:4px solid var(--gold);background:#fff8ec;border-radius:8px;color:var(--ink);line-height:1.7}
-@media(max-width:650px){.info-grid,.team-list{grid-template-columns:1fr}.info-section{padding:42px 18px}}
-</style>
-<section class="info-section" id="contactTeam">
-  <div class="section-heading">
-    <div class="eyebrow">Đồng hành cùng chúng tôi</div>
-    <h2>Liên hệ &amp; Đội ngũ sáng tác</h2>
-    <p>Thông tin hỗ trợ khi bạn gặp vấn đề trong quá trình trải nghiệm website.</p>
-  </div>
-  <div class="info-grid">
-    <article class="info-card" id="contactInfo">
-      <h3>Hỗ trợ và liên hệ</h3>
-      <p>Nếu website gặp lỗi, không tải được nội dung, không đăng nhập được hoặc bạn muốn góp ý, vui lòng liên hệ với nhóm quản trị/đội ngũ sáng tác qua kênh liên lạc chính thức mà nhóm đã cung cấp.</p>
-      <ol class="contact-steps">
-        <li>Mô tả ngắn gọn vấn đề bạn đang gặp phải.</li>
-        <li>Ghi rõ thiết bị và trình duyệt đang sử dụng.</li>
-        <li>Đính kèm ảnh chụp màn hình lỗi (nếu có) và thời điểm xảy ra.</li>
-        <li>Không gửi mật khẩu hoặc thông tin đăng nhập cho bất kỳ ai.</li>
-      </ol>
-      <div class="contact-note"><strong>Lưu ý:</strong> Website hiện chưa công bố địa chỉ email hoặc số điện thoại hỗ trợ. Hãy sử dụng kênh liên hệ do nhóm trực tiếp cung cấp để tránh gửi thông tin đến địa chỉ không xác thực.</div>
-    </article>
-    <article class="info-card" id="creatorTeam">
-      <h3>Đội ngũ sáng tác</h3>
-      <p>Website “Hương Vị Sóc Trăng” được thực hiện bởi:</p>
-      <ol class="team-list">
-        <li>Quách Tố Mẫn</li>
-        <li>Yết Tăng Kim Hương</li>
-        <li>Trịnh Như Ý</li>
-        <li>Lâm Châu Ngọc Vân</li>
-        <li>Nguyễn Ngọc Gia Hân</li>
-        <li>Huỳnh Trần Anh Thư</li>
-      </ol>
-    </article>
-  </div>
-</section>
-
-<footer><strong>HƯƠNG VỊ SÓC TRĂNG</strong><br>Cùng gìn giữ và lan tỏa nét đẹp ẩm thực quê hương.<br><small>© 2026 · Dự án giới thiệu ẩm thực Sóc Trăng</small></footer>
+<footer><strong>HƯƠNG VỊ SÓC TRĂNG</strong><br>Cùng gìn giữ và lan tỏa nét đẹp ẩm thực quê hương.
+<div id="groupAuthors" style="max-width:560px;margin:22px auto 18px;padding:16px 22px;border:2px solid var(--gold);border-radius:16px;background:#fffdf8;color:var(--ink);text-align:left;box-shadow:0 6px 18px #00000012">
+  <div style="text-align:center;font-weight:800;color:var(--wine);margin-bottom:10px">THÀNH VIÊN THỰC HIỆN</div>
+  <ol style="margin:0;padding-left:28px;line-height:1.9;font-weight:700">
+    <li style="color:#d35400">Quách Tố Mẫn</li>
+    <li style="color:#2471a3">Trịnh Như Ý</li>
+    <li style="color:#239b56">Lâm Châu Ngọc Vân</li>
+    <li style="color:#a932a0">Huỳnh Trần Anh Thư</li>
+    <li style="color:#b7950b">Nguyễn Ngọc Gia Hân</li>
+    <li style="color:#c0392b">Yết Tăng Kim Hương</li>
+  </ol>
+  <div style="text-align:center;margin-top:12px;color:#5d4037;font-weight:700;font-family:Georgia,serif">y = ax² + bx + c</div>
+</div>
+<small>© 2026 · Dự án giới thiệu ẩm thực Sóc Trăng</small></footer>
 <script>
 // Lấy các vùng giao diện sau khi HTML đã được tải.
 const homeView = document.getElementById('homeView');
